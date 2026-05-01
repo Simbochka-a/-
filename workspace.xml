@@ -1,0 +1,176 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="AutoImportSettings">
+    <option name="autoReloadType" value="SELECTIVE" />
+  </component>
+  <component name="ChangeListManager">
+    <list default="true" id="87aa8245-46a9-4830-b3c5-1bcfc1984319" name="Changes" comment="laba4 - 1part">
+      <change afterPath="$PROJECT_DIR$/Kursova/.idea/compiler.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Kursova/.idea/jarRepositories.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Kursova/.idea/workspace.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Kursova/Kursova.iml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Kursova/src/main/java/com/example/kursova/generalobject/City.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Kursova/src/main/java/com/example/kursova/macroobjects/CityZone.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Kursova/src/main/java/com/example/kursova/macroobjects/Dump.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Kursova/src/main/java/com/example/kursova/macroobjects/Park.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Kursova/src/main/java/com/example/kursova/macroobjects/PetStore.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Kursova/src/main/java/com/example/kursova/methods/CONSTANT.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Kursova/src/main/java/com/example/kursova/methods/DogsComparator.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Kursova/src/main/java/com/example/kursova/methods/Events.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Kursova/src/main/java/com/example/kursova/methods/Methods.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Kursova/src/main/java/com/example/kursova/methods/MinMap.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Kursova/src/main/java/com/example/kursova/microobjects/Decorative.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Kursova/src/main/java/com/example/kursova/microobjects/Fight.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Kursova/src/main/java/com/example/kursova/microobjects/Wild.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Kursova/src/main/java/com/example/kursova/windows/AddNewDogWindow.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Kursova/src/main/resources/bone.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Kursova/src/main/resources/city.jpg" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Kursova/src/main/resources/decorative.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Kursova/src/main/resources/dump.jpg" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Kursova/src/main/resources/fight.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Kursova/src/main/resources/heart.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Kursova/src/main/resources/park.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Kursova/src/main/resources/pet_store.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Kursova/src/main/resources/wild.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Kursova/target/classes/com/example/kursova/HelloController.class" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Kursova/target/classes/com/example/kursova/Main.class" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Kursova/target/classes/com/example/kursova/addWindow.fxml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Kursova/target/classes/com/example/kursova/changeParametersWindow.fxml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Kursova/target/classes/com/example/kursova/methods/CONSTANT.class" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Kursova/target/classes/com/example/kursova/methods/Events.class" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Kursova/target/classes/com/example/kursova/methods/Methods.class" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Kursova/target/classes/com/example/kursova/methods/MinMap.class" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Kursova/target/classes/com/example/kursova/methods/ObjectArray.class" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Kursova/target/classes/com/example/kursova/searchWindow.fxml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Kursova/target/classes/com/example/kursova/windows/ChangeParametersWindow.class" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Kursova/target/classes/com/example/kursova/windows/SearchWindow.class" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Kursova/target/classes/module-info.class" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/.idea/misc.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/misc.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Kursova/.idea/inspectionProfiles/Project_Default.xml" beforeDir="false" afterPath="$PROJECT_DIR$/Kursova/.idea/inspectionProfiles/Project_Default.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Kursova/.idea/misc.xml" beforeDir="false" afterPath="$PROJECT_DIR$/Kursova/.idea/misc.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Kursova/.idea/vcs.xml" beforeDir="false" afterPath="$PROJECT_DIR$/Kursova/.idea/vcs.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Kursova/README.md" beforeDir="false" afterPath="$PROJECT_DIR$/Kursova/README.md" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Kursova/history.txt" beforeDir="false" afterPath="$PROJECT_DIR$/Kursova/history.txt" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Kursova/pom.xml" beforeDir="false" afterPath="$PROJECT_DIR$/Kursova/pom.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Kursova/src/images/Roulette.jpg" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Kursova/src/images/blackjack.jpg" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Kursova/src/images/coin.png" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Kursova/src/images/poker.jpg" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Kursova/src/images/poor.png" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Kursova/src/main/java/com/example/kursova/Main.java" beforeDir="false" afterPath="$PROJECT_DIR$/Kursova/src/main/java/com/example/kursova/Main.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Kursova/src/main/java/com/example/kursova/ObjectArray.java" beforeDir="false" afterPath="$PROJECT_DIR$/Kursova/src/main/java/com/example/kursova/methods/ObjectArray.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Kursova/src/main/java/com/example/kursova/PlayersComparator.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Kursova/src/main/java/com/example/kursova/macroobjects/Blackjack.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Kursova/src/main/java/com/example/kursova/macroobjects/CasinoGame.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Kursova/src/main/java/com/example/kursova/macroobjects/Poker.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Kursova/src/main/java/com/example/kursova/macroobjects/Roulette.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Kursova/src/main/java/com/example/kursova/microobjects/Player.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Kursova/src/main/java/com/example/kursova/microobjects/Poor.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Kursova/src/main/java/com/example/kursova/windows/AddPoorWindow.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Kursova/src/main/java/com/example/kursova/windows/ChangeParametersWindow.java" beforeDir="false" afterPath="$PROJECT_DIR$/Kursova/src/main/java/com/example/kursova/windows/ChangeParametersWindow.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Kursova/src/main/java/com/example/kursova/windows/SearchWindow.java" beforeDir="false" afterPath="$PROJECT_DIR$/Kursova/src/main/java/com/example/kursova/windows/SearchWindow.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Kursova/src/main/java/module-info.java" beforeDir="false" afterPath="$PROJECT_DIR$/Kursova/src/main/java/module-info.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Kursova/src/main/resources/com/example/kursova/addWindow.fxml" beforeDir="false" afterPath="$PROJECT_DIR$/Kursova/src/main/resources/com/example/kursova/addWindow.fxml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Kursova/src/main/resources/com/example/kursova/changeParametersWindow.fxml" beforeDir="false" afterPath="$PROJECT_DIR$/Kursova/src/main/resources/com/example/kursova/changeParametersWindow.fxml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Kursova/src/main/resources/com/example/kursova/searchWindow.fxml" beforeDir="false" afterPath="$PROJECT_DIR$/Kursova/src/main/resources/com/example/kursova/searchWindow.fxml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/list.ser" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/player.ser" beforeDir="false" />
+    </list>
+    <option name="SHOW_DIALOG" value="false" />
+    <option name="HIGHLIGHT_CONFLICTS" value="true" />
+    <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
+    <option name="LAST_RESOLUTION" value="IGNORE" />
+  </component>
+  <component name="FileTemplateManagerImpl">
+    <option name="RECENT_TEMPLATES">
+      <list>
+        <option value="Class" />
+        <option value="FxmlFile" />
+      </list>
+    </option>
+  </component>
+  <component name="Git.Settings">
+    <option name="RECENT_GIT_ROOT_PATH" value="$PROJECT_DIR$/Kursova" />
+  </component>
+  <component name="MarkdownSettingsMigration">
+    <option name="stateVersion" value="1" />
+  </component>
+  <component name="ProjectColorInfo"><![CDATA[{
+  "associatedIndex": 1
+}]]></component>
+  <component name="ProjectId" id="2RYjaX1SuuFadgyn9UuiBM4BAPy" />
+  <component name="ProjectViewState">
+    <option name="hideEmptyMiddlePackages" value="true" />
+    <option name="showLibraryContents" value="true" />
+  </component>
+  <component name="PropertiesComponent"><![CDATA[{
+  "keyToString": {
+    "ASKED_SHARE_PROJECT_CONFIGURATION_FILES": "true",
+    "Application.Main.executor": "Run",
+    "RunOnceActivity.OpenProjectViewOnStart": "true",
+    "RunOnceActivity.ShowReadmeOnStart": "true",
+    "SHARE_PROJECT_CONFIGURATION_FILES": "true",
+    "git-widget-placeholder": "Rebasing main",
+    "kotlin-language-version-configured": "true",
+    "last_opened_file_path": "C:/Users/u4693/OneDrive/Рабочий стол/kursova_app",
+    "project.structure.last.edited": "Project",
+    "project.structure.proportion": "0.15",
+    "project.structure.side.proportion": "0.0"
+  }
+}]]></component>
+  <component name="RecentsManager">
+    <key name="CopyFile.RECENT_KEYS">
+      <recent name="D:\VNTU\1 course\Kursova\Kursova_Angela\kursova_app\Kursova\src\main\resources" />
+    </key>
+    <key name="CopyClassDialog.RECENTS_KEY">
+      <recent name="com.example.kursova.methods" />
+      <recent name="com.example.kursova.macroobjects" />
+    </key>
+  </component>
+  <component name="RunManager">
+    <configuration name="Main" type="Application" factoryName="Application" temporary="true" nameIsGenerated="true">
+      <option name="MAIN_CLASS_NAME" value="com.example.kursova.Main" />
+      <module name="Kursova" />
+      <extension name="coverage">
+        <pattern>
+          <option name="PATTERN" value="com.example.kursova.*" />
+          <option name="ENABLED" value="true" />
+        </pattern>
+      </extension>
+      <method v="2">
+        <option name="Make" enabled="true" />
+      </method>
+    </configuration>
+    <recent_temporary>
+      <list>
+        <item itemvalue="Application.Main" />
+      </list>
+    </recent_temporary>
+  </component>
+  <component name="SpellCheckerSettings" RuntimeDictionaries="0" Folders="0" CustomDictionaries="0" DefaultDictionary="application-level" UseSingleDictionary="true" transferred="true" />
+  <component name="TaskManager">
+    <task active="true" id="Default" summary="Default task">
+      <changelist id="87aa8245-46a9-4830-b3c5-1bcfc1984319" name="Changes" comment="" />
+      <created>1687433972818</created>
+      <option name="number" value="Default" />
+      <option name="presentableId" value="Default" />
+      <updated>1687433972818</updated>
+    </task>
+    <servers />
+  </component>
+  <component name="Vcs.Log.Tabs.Properties">
+    <option name="TAB_STATES">
+      <map>
+        <entry key="MAIN">
+          <value>
+            <State />
+          </value>
+        </entry>
+      </map>
+    </option>
+  </component>
+  <component name="VcsManagerConfiguration">
+    <MESSAGE value="laba4 - 1part" />
+    <option name="LAST_COMMIT_MESSAGE" value="laba4 - 1part" />
+  </component>
+</project>
